@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "2.3.0-beta",
-      "versionCode": 26,
-      "summary": "Beta, first car test: on a 3.2 the driver display's live map should no longer flicker. Try it parked. If the display looks wrong, turn Maps off or restart the unit.",
+      "version": "2.4.0-beta",
+      "versionCode": 27,
+      "summary": "Beta: now a media app. New live map on a 3.2, not yet tried in a car: try it parked. If the driver display looks wrong, turn Maps off or restart the unit.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-2.3.0-beta.zip",
-      "size": 815136,
-      "sha256": "2f4eb1f7f53cc59324f2cdcad5fab7695deb64986afbb6f5f55ab011c8b1cab7",
+      "url": "packages/0x000000DA-2.4.0-beta.zip",
+      "size": 815133,
+      "sha256": "5c1dbbb315bf610aa9c38c5a965598f7960fc8707fecf4d1f138f80b1b417978",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "2.3.0-beta",
+          "versionCode": 26,
+          "url": "packages/0x000000DA-2.3.0-beta.zip",
+          "size": 815136,
+          "sha256": "2f4eb1f7f53cc59324f2cdcad5fab7695deb64986afbb6f5f55ab011c8b1cab7",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "2.2.1-beta",
           "versionCode": 25,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.7.0-beta.zip",
           "size": 429387,
           "sha256": "74a0f9869374cc3f3671bd319f05aeb9b1e4bdf95557cc63fc9e46d06cba2185",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.6.0-beta",
-          "versionCode": 14,
-          "url": "packages/0x000000DA-1.6.0-beta.zip",
-          "size": 428682,
-          "sha256": "c8d0e7c3ad8ae376845a513ff1fc79c21ad06205b496b598540e988e933ef93f",
           "ihu": [
             "3.0",
             "3.1",
