@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.8.0-beta",
-      "versionCode": 16,
-      "summary": "Android Auto in full screen, by cable or Wi-Fi. New: the small view uses the whole width, with settings and full screen buttons; a live map for the 12.3-inch display (test).",
+      "version": "1.9.0-beta",
+      "versionCode": 17,
+      "summary": "Android Auto in full screen, by cable or Wi-Fi. New: set the size in dpi and reconnect the phone right away; the small view uses the full width; a hint when a USB socket gives no answer.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.8.0-beta.zip",
-      "size": 433937,
-      "sha256": "03fd575dc277db5b24fe16b51efddf1c527fad31844faeb4846ba3a8b6285793",
+      "url": "packages/0x000000DA-1.9.0-beta.zip",
+      "size": 435447,
+      "sha256": "4789830b887787da67e9b414b547333a19d5c4982e3f4cd15f14cf0ca2fe25dc",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.8.0-beta",
+          "versionCode": 16,
+          "url": "packages/0x000000DA-1.8.0-beta.zip",
+          "size": 433937,
+          "sha256": "03fd575dc277db5b24fe16b51efddf1c527fad31844faeb4846ba3a8b6285793",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.7.0-beta",
           "versionCode": 15,
