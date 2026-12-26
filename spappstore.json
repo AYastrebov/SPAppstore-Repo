@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.12.0",
-      "versionCode": 20,
-      "summary": "Android Auto in full screen, by cable or Wi-Fi. New: a new icon, and a phone that goes silent is connected again sooner. The same version as on the main list.",
+      "version": "1.13.0-beta",
+      "versionCode": 21,
+      "summary": "IHU 3.0: new full-screen picture and live map on the driver display, tried in one car. On a 3.0, turn off auto-launch of the car's own Android Auto. IHU 3.2: works as before.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.12.0.zip",
-      "size": 460005,
-      "sha256": "074274af349e73748902987a398ffb6b9371f4ad65d7fcb701df6513726bda8b",
+      "url": "packages/0x000000DA-1.13.0-beta.zip",
+      "size": 809602,
+      "sha256": "b6e87c48724f5fcfd2b135d4ca7bc1a416ae1ad68b33356c061b952176e844e9",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.12.0",
+          "versionCode": 20,
+          "url": "packages/0x000000DA-1.12.0.zip",
+          "size": 460005,
+          "sha256": "074274af349e73748902987a398ffb6b9371f4ad65d7fcb701df6513726bda8b",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.11.0-beta",
           "versionCode": 19,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.2.0-beta.zip",
           "size": 390123,
           "sha256": "c5f3ac44e9ab6c857ad6e172ff6c89e3a5b05896834f4d60c18ee1ac5efbc0d8",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.1.0-beta",
-          "versionCode": 7,
-          "url": "packages/0x000000DA-1.1.0-beta.zip",
-          "size": 333120,
-          "sha256": "ea0d57cb2bdd5683326cd3b7f1b74273f52802d6db6b249c8c4905ec53acab55",
           "ihu": [
             "3.0",
             "3.1",
