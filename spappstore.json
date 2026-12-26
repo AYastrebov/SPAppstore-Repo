@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "2.6.0-beta",
-      "versionCode": 29,
-      "summary": "Clean map on the driver display on a 3.1/3.2 as well: a small card with the next turn (Joker), on top of the faster map. Not yet tried in a 3.1/3.2",
+      "version": "3.0.0",
+      "versionCode": 30,
+      "summary": "Full release: a faster, cleaner live map on the driver display, simpler settings, a media app. The same as on the main list, here for the 3.0 and 3.1 as well",
       "author": "aaayd",
-      "url": "packages/0x000000DA-2.6.0-beta.zip",
-      "size": 769537,
-      "sha256": "b867dca3e42ebce23efe89d062a14da79b7f80a8e234e64449d31d4bb010e030",
+      "url": "packages/0x000000DA-3.0.0.zip",
+      "size": 769500,
+      "sha256": "25891d3fa12f8d3c23033af59b70baab5e45c4c48a295cc0bebe840720394d0a",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "2.6.0-beta",
+          "versionCode": 29,
+          "url": "packages/0x000000DA-2.6.0-beta.zip",
+          "size": 769537,
+          "sha256": "b867dca3e42ebce23efe89d062a14da79b7f80a8e234e64449d31d4bb010e030",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "2.5.0-beta",
           "versionCode": 28,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.10.0-beta.zip",
           "size": 437722,
           "sha256": "3036f1863c3225f508be3fb93155a64cb1ac4e538ddc165c94b215b6c94d4722",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.9.0-beta",
-          "versionCode": 17,
-          "url": "packages/0x000000DA-1.9.0-beta.zip",
-          "size": 435447,
-          "sha256": "4789830b887787da67e9b414b547333a19d5c4982e3f4cd15f14cf0ca2fe25dc",
           "ihu": [
             "3.0",
             "3.1",
