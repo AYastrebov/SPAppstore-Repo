@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "2.2.1-beta",
-      "versionCode": 25,
-      "summary": "Beta: much more detailed logs for finding out why a connection drops, and a try to revive it first. Logs are no longer copied to a USB stick.",
+      "version": "2.3.0-beta",
+      "versionCode": 26,
+      "summary": "Beta, first car test: on a 3.2 the driver display's live map should no longer flicker. Try it parked. If the display looks wrong, turn Maps off or restart the unit.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-2.2.1-beta.zip",
-      "size": 813092,
-      "sha256": "dda028fe4b2805606c24458e212aec02f86ec69dc57d1b29c26d319e690c5748",
+      "url": "packages/0x000000DA-2.3.0-beta.zip",
+      "size": 815136,
+      "sha256": "2f4eb1f7f53cc59324f2cdcad5fab7695deb64986afbb6f5f55ab011c8b1cab7",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "2.2.1-beta",
+          "versionCode": 25,
+          "url": "packages/0x000000DA-2.2.1-beta.zip",
+          "size": 813092,
+          "sha256": "dda028fe4b2805606c24458e212aec02f86ec69dc57d1b29c26d319e690c5748",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "2.2.0-beta",
           "versionCode": 24,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.6.0-beta.zip",
           "size": 428682,
           "sha256": "c8d0e7c3ad8ae376845a513ff1fc79c21ad06205b496b598540e988e933ef93f",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.5.0-beta",
-          "versionCode": 13,
-          "url": "packages/0x000000DA-1.5.0-beta.zip",
-          "size": 444860,
-          "sha256": "af84ad0f3b928888c34601f707f0c31f549df657b9eab78e7dfd505265a07350",
           "ihu": [
             "3.0",
             "3.1",
