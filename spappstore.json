@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "2.4.0-beta",
-      "versionCode": 27,
-      "summary": "Beta: now a media app. New live map on a 3.2, not yet tried in a car: try it parked. If the driver display looks wrong, turn Maps off or restart the unit.",
+      "version": "2.5.0-beta",
+      "versionCode": 28,
+      "summary": "The map on the driver display is much faster on a 3.1/3.2: a faster decoder, no waiting, late pictures are skipped. Not yet tried in a car",
       "author": "aaayd",
-      "url": "packages/0x000000DA-2.4.0-beta.zip",
-      "size": 815133,
-      "sha256": "5c1dbbb315bf610aa9c38c5a965598f7960fc8707fecf4d1f138f80b1b417978",
+      "url": "packages/0x000000DA-2.5.0-beta.zip",
+      "size": 769410,
+      "sha256": "6313bc091376fbf2802be428e1cab527727468b48952cb0f98527a960a667ecc",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "2.4.0-beta",
+          "versionCode": 27,
+          "url": "packages/0x000000DA-2.4.0-beta.zip",
+          "size": 815133,
+          "sha256": "5c1dbbb315bf610aa9c38c5a965598f7960fc8707fecf4d1f138f80b1b417978",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "2.3.0-beta",
           "versionCode": 26,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.8.0-beta.zip",
           "size": 433937,
           "sha256": "03fd575dc277db5b24fe16b51efddf1c527fad31844faeb4846ba3a8b6285793",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.7.0-beta",
-          "versionCode": 15,
-          "url": "packages/0x000000DA-1.7.0-beta.zip",
-          "size": 429387,
-          "sha256": "74a0f9869374cc3f3671bd319f05aeb9b1e4bdf95557cc63fc9e46d06cba2185",
           "ihu": [
             "3.0",
             "3.1",
