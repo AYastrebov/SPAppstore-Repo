@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.10.0-beta",
-      "versionCode": 18,
-      "summary": "Android Auto in full screen, by cable or Wi-Fi. New: lanes below the turn on the driver display (protocol = 7), and the live map comes back after the navigation has hidden it.",
+      "version": "1.11.0-beta",
+      "versionCode": 19,
+      "summary": "Android Auto in full screen, by cable or Wi-Fi. New: the next turn, or the song with its cover, above the small view on the home screen.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.10.0-beta.zip",
-      "size": 437722,
-      "sha256": "3036f1863c3225f508be3fb93155a64cb1ac4e538ddc165c94b215b6c94d4722",
+      "url": "packages/0x000000DA-1.11.0-beta.zip",
+      "size": 445095,
+      "sha256": "6b0aff68592367f7a13e45df86a75f4695172e385caced3ab1a680ef9ff3775a",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.10.0-beta",
+          "versionCode": 18,
+          "url": "packages/0x000000DA-1.10.0-beta.zip",
+          "size": 437722,
+          "sha256": "3036f1863c3225f508be3fb93155a64cb1ac4e538ddc165c94b215b6c94d4722",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.9.0-beta",
           "versionCode": 17,
