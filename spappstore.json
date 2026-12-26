@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.5.0-beta",
-      "versionCode": 13,
-      "summary": "Android Auto on the full screen. New: the small view shows Android Auto too, with buttons for settings and full screen. Also to test: the steering wheel's voice button.",
+      "version": "1.6.0-beta",
+      "versionCode": 14,
+      "summary": "Android Auto on the full screen. New: always dark, in the look of Homebrew, and the small view shows Android Auto too. Also to test: the steering wheel's voice button.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.5.0-beta.zip",
-      "size": 444860,
-      "sha256": "af84ad0f3b928888c34601f707f0c31f549df657b9eab78e7dfd505265a07350",
+      "url": "packages/0x000000DA-1.6.0-beta.zip",
+      "size": 428682,
+      "sha256": "c8d0e7c3ad8ae376845a513ff1fc79c21ad06205b496b598540e988e933ef93f",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.5.0-beta",
+          "versionCode": 13,
+          "url": "packages/0x000000DA-1.5.0-beta.zip",
+          "size": 444860,
+          "sha256": "af84ad0f3b928888c34601f707f0c31f549df657b9eab78e7dfd505265a07350",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.4.0-beta",
           "versionCode": 12,
