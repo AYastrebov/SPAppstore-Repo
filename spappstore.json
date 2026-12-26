@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "1.4.0-beta",
-      "versionCode": 12,
-      "summary": "Android Auto on the full screen. New: the steering wheel's voice button is fixed (please test), the driver display's map can stay during a route, microphone and sound fixes.",
+      "version": "1.5.0-beta",
+      "versionCode": 13,
+      "summary": "Android Auto on the full screen. New: the small view shows Android Auto too, with buttons for settings and full screen. Also to test: the steering wheel's voice button.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-1.4.0-beta.zip",
-      "size": 441663,
-      "sha256": "4712ed3b0003d4c094767ee3bb6a8741f28b637518ba9d230c196fc6b7f9d378",
+      "url": "packages/0x000000DA-1.5.0-beta.zip",
+      "size": 444860,
+      "sha256": "af84ad0f3b928888c34601f707f0c31f549df657b9eab78e7dfd505265a07350",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "1.4.0-beta",
+          "versionCode": 12,
+          "url": "packages/0x000000DA-1.4.0-beta.zip",
+          "size": 441663,
+          "sha256": "4712ed3b0003d4c094767ee3bb6a8741f28b637518ba9d230c196fc6b7f9d378",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "1.3.0-beta",
           "versionCode": 11,
