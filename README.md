@@ -5,28 +5,25 @@ If it is not in your list: open **Homebrew**, then **Repositories**, **Add repos
 
 | App | Version | IHU | By | Source |
 |---|---|---|---|---|
-| Android Auto+ | 3.5.0-beta | 3.2; 3.0 and 3.1 as a test | aaayd | [Source](sources/AndroidAutoPlus-3.5.0-beta.zip), also on [GitHub](https://github.com/aaayd/SensusAndroidAutoPlus/tree/beta) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, with the voice button on the steering wheel (hold it) and [music and turns on the driver display](https://github.com/aaayd/SensusAndroidAutoPlus/blob/beta/docs/DETAILS.md#the-driver-display), made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
-| Doom | 0.1.2 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
+| Android Auto+ | 3.1.0 | 3.2 only | aaayd | [Source](sources/AndroidAutoPlus-3.1.0.zip), also on [GitHub](https://github.com/aaayd/SensusAndroidAutoPlus) ([GPL 3.0](licenses/androidautoplus.txt)). Android Auto on the full screen, by cable or Wi-Fi, with the voice button on the steering wheel (hold it) and [music, turns and a map on the driver display](https://github.com/aaayd/SensusAndroidAutoPlus/blob/main/docs/DETAILS.md#the-driver-display), made after [OpenAuto Prodigy](https://github.com/mrmees/openauto-prodigy). **You need:** an IHU 3.2 that has the car's own Android Auto, with its auto-launch turned off; an Android phone with Android Auto set up; a USB data cable in the socket the car's own Android Auto uses. No certificate needed: the public one of aasdk is in it. Unofficial, not affiliated with Google |
+| Doom | 0.1.3 | 3.0, 3.2 | id Software / doomgeneric | [SensusDoom](https://github.com/aaayd/SensusDoom) ([GPL 2.0](licenses/doom.txt)), with the shareware WAD |
 | Fuel | 0.1.2-beta | 3.0, 3.2 | nis057489 | [Source](sources/Fuel-0.1.2-beta.zip) ([PolyForm Noncommercial](licenses/fuel.txt), made from Weather). [Premium fuel around the car](docs/fuel/README.md): the cheapest, the nearest, and whether the drive is worth it. Prices in France, Austria and Western Australia, with a free key in Germany, Queensland and South Australia; stations only elsewhere. Runs in a car with a 3.2, sending a station to the navigation works there; not tried on a 3.0 |
 | Lichess | 1.0.0 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/lichess.txt). Unofficial client for [Lichess](https://lichess.org): people, its computer, puzzles and TV, a computer that needs no internet, and 1v1 for two people at one screen. Log in with a phone through [this page](https://github.com/aaayd/SensusLichess-login). Name and logo belong to Lichess |
-| Lysview | 0.1.0-beta | 3.2 only | Zephyre195 | [lysviewv2.0](https://github.com/Lystic317/lysviewv2.0) ([GPL 2.0](licenses/lysview.txt)). CarPlay in full view, with news, Wikipedia and a browser. Not yet tried in a car |
-| OpenIHU Diagnostics | 0.1.2-beta | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/openihu-diagnostics.txt). Tested with simulated cars only. Tries to read the car with nothing plugged in; not yet proven on a car |
+| Lysview | 0.1.0-beta | 3.2 only | Zephyre195 | [lysviewv2.0](https://github.com/Lystic317/lysviewv2.0) ([GPL 2.0](licenses/lysview.txt)). CarPlay in full view, with news, Wikipedia and a browser. For units with CarPlay enabled. A beta, not yet tried in a car |
 | RemoteLogger | 0.1.2 | 3.0, 3.2 | aaayd | [SensusRemoteLogger](https://github.com/aaayd/SensusRemoteLogger) ([PolyForm Noncommercial](licenses/remotelogger.txt)). Uploads the logs of all homebrew apps, and those on a USB stick, to **your own** log server (tusd), on the internet or in your home network; there is none in it. A server in the home network has not been tried from a car yet |
-| SensusAuto | 0.1.0-beta | 3.2 only | aaayd | [Source](sources/SensusAuto-0.1.0-beta.zip) ([GPL 2.0](licenses/sensusauto.txt)). Android Auto on the full screen, by cable or Wi-Fi. Tested with a simulated phone only, never in a car. It has no certificate from Google, so an ordinary phone will probably refuse it |
-| SensusMirror | 0.2.2-beta | 3.2 only | aaayd | [Source](sources/SensusMirror-0.2.2-beta.zip) ([GPL 2.0](licenses/sensusmirror.txt)). Shows the running session of the car's own Android Auto large. View only, for a minute at a time, parked. 0.2.1 made a unit restart, twice, and is no longer offered; 0.2.2 is more careful and leaves out a step that everything stopped in, but is tested on a PC against stand-ins only |
 | Sensus Capture | SF | 3.0 only | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) ([MIT](licenses/sensus-capture.txt)) |
 | Weather | 0.1.4 | 3.0, 3.2 | aaayd | [PolyForm Noncommercial](licenses/weather.txt). Forecasts for half and full screen. Weather data by [Open-Meteo](https://open-meteo.com/) and place names by [GeoNames](https://www.geonames.org/) (both CC BY 4.0), pictures by [Meteocons](https://github.com/basmilius/meteocons) (MIT) |
 
-**IHU 3.0:** Doom, Lichess, OpenIHU Diagnostics and Weather are built for its processor from the versions above on, and run on an emulated one. Nobody has
-tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. SensusAuto needs a video decoder that the 3.0
-does not have.
+**Betas:** OpenIHU Diagnostics and SensusAuto (Android Auto, IHU 3.2 only) are not proven in a car yet, so they are only on the
+[`beta` branch](https://github.com/aaayd/SPAppstore-Repo/tree/beta). To see them in Homebrew: **Repositories**, **Branch**, `beta`.
 
-**Android Auto+ on a 3.0 or 3.1** is a test from 1.1.0-beta on: it has a second video decoder for the 3.0, which is tested on a PC only.
-[What is tested, and where to send the log](https://github.com/aaayd/SensusAndroidAutoPlus/blob/beta/docs/DETAILS.md#the-ihu-30-and-31). Its 1.0.1-beta is for the 3.2 only.
+**IHU 3.0:** Doom and Weather (from 0.1.2 on) and Lichess are built for its processor, and run on an emulated one. Nobody has
+tried them in a car with a 3.0 yet. Their older versions are for the 3.2 only: they crash on a 3.0. Android Auto+ for the 3.0
+and 3.1 is a test, on the `beta` branch only.
 
-**IHU 3.1:** only Android Auto+ is listed for it, as a test. Which processor it has is not known.
+**IHU 3.1:** not listed for now. Which processor it has is not known.
 
-The packages are `.vbf` files as their authors released them. Installing them needs Homebrew 0.1.16 or later.
+The packages are zips, or `.vbf` files as their authors released them. Installing a `.vbf` needs Homebrew 0.1.16 or later.
 
 Apps run with full access to the head unit. Install only what you trust.
 
@@ -48,6 +45,17 @@ This repository is on by default in Homebrew, so an app in it is listed for ever
 
 Only send apps that you made or may pass on. For an update, raise `ApplicationVersion`
 ([how](https://github.com/aaayd/SPAppstore-SampleRepo/blob/main/docs/updating-an-app.md)) and make another pull request.
+
+## Logs
+
+Homebrew, Doom and Weather write their logs to one shared place on the unit, each in a folder of its own, so that they can all be
+found together:
+
+```
+\HDD3\homebrew\logs\<App>\<program>.log
+```
+
+Please have your app do the same, and write nothing private there: any app can read it. [The rules, and a C file that does it for you](https://github.com/aaayd/SPAppstore/blob/main/docs/logging.md).
 
 ## Your own repository
 

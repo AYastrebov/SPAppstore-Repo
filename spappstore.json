@@ -5,67 +5,17 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.5.0-beta",
-      "versionCode": 35,
-      "summary": "Wireless: the app turns the car's hotspot on when the phone connects, and finds the hotspot's address by itself. Pair the phone again once with the app open.",
+      "version": "3.1.0",
+      "versionCode": 31,
+      "summary": "Android Auto on the full screen, with a fast live map on the driver display (set its application to Map). First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.5.0-beta.zip",
-      "size": 840795,
-      "sha256": "5ea4174fb33811bf3c1541e127cbb8db8eb46046c560b47a3fc11496629db200",
+      "url": "packages/0x000000DA-3.1.0.zip",
+      "size": 770989,
+      "sha256": "ab310d052434dbf161f0cc3a52f9bd17af9e3fbfb25f97e52c1daf1d2aa2d454",
       "ihu": [
-        "3.0",
-        "3.1",
         "3.2"
       ],
       "versions": [
-        {
-          "version": "3.4.0-beta",
-          "versionCode": 34,
-          "url": "packages/0x000000DA-3.4.0-beta.zip",
-          "size": 839410,
-          "sha256": "41a3fe71a890b6d80b19302f415de8c36d8ad39cdf7648ff56d519a409f1ffe1",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.3.0-beta",
-          "versionCode": 33,
-          "url": "packages/0x000000DA-3.3.0-beta.zip",
-          "size": 838331,
-          "sha256": "331b0fbcfc71d605b1c0fb43f6d7b4aa319853f13c41e54959bbf678263bf8b0",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.2.0-beta",
-          "versionCode": 32,
-          "url": "packages/0x000000DA-3.2.0-beta.zip",
-          "size": 834812,
-          "sha256": "8b796af73e69776a4ccd4eea1d39e47e5c8ba1829c697c0c2955490dbda9f921",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.1.0",
-          "versionCode": 31,
-          "url": "packages/0x000000DA-3.1.0.zip",
-          "size": 770989,
-          "sha256": "ab310d052434dbf161f0cc3a52f9bd17af9e3fbfb25f97e52c1daf1d2aa2d454",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
         {
           "version": "3.0.0",
           "versionCode": 30,
@@ -73,92 +23,46 @@
           "size": 769500,
           "sha256": "25891d3fa12f8d3c23033af59b70baab5e45c4c48a295cc0bebe840720394d0a",
           "ihu": [
-            "3.0",
-            "3.1",
             "3.2"
           ]
         },
         {
-          "version": "2.6.0-beta",
-          "versionCode": 29,
-          "url": "packages/0x000000DA-2.6.0-beta.zip",
-          "size": 769537,
-          "sha256": "b867dca3e42ebce23efe89d062a14da79b7f80a8e234e64449d31d4bb010e030",
+          "version": "2.0.0",
+          "versionCode": 22,
+          "url": "packages/0x000000DA-2.0.0.zip",
+          "size": 809708,
+          "sha256": "543a85660c300e65ebbb7c6c1ef08a615e0f8fc1970cf6d31c0710d1752ca9be",
           "ihu": [
-            "3.0",
-            "3.1",
             "3.2"
           ]
         },
         {
-          "version": "2.5.0-beta",
-          "versionCode": 28,
-          "url": "packages/0x000000DA-2.5.0-beta.zip",
-          "size": 769410,
-          "sha256": "6313bc091376fbf2802be428e1cab527727468b48952cb0f98527a960a667ecc",
+          "version": "1.12.0",
+          "versionCode": 20,
+          "url": "packages/0x000000DA-1.12.0.zip",
+          "size": 460005,
+          "sha256": "074274af349e73748902987a398ffb6b9371f4ad65d7fcb701df6513726bda8b",
           "ihu": [
-            "3.0",
-            "3.1",
             "3.2"
           ]
         },
         {
-          "version": "2.4.0-beta",
-          "versionCode": 27,
-          "url": "packages/0x000000DA-2.4.0-beta.zip",
-          "size": 815133,
-          "sha256": "5c1dbbb315bf610aa9c38c5a965598f7960fc8707fecf4d1f138f80b1b417978",
+          "version": "1.2.0",
+          "versionCode": 9,
+          "url": "packages/0x000000DA-1.2.0.zip",
+          "size": 390093,
+          "sha256": "98659525531e5aebaf0b9370bd4b5b5039b06b5802b36b421fdf5584f30259f5",
           "ihu": [
-            "3.0",
-            "3.1",
             "3.2"
           ]
         },
         {
-          "version": "2.3.0-beta",
-          "versionCode": 26,
-          "url": "packages/0x000000DA-2.3.0-beta.zip",
-          "size": 815136,
-          "sha256": "2f4eb1f7f53cc59324f2cdcad5fab7695deb64986afbb6f5f55ab011c8b1cab7",
+          "version": "1.0.0",
+          "versionCode": 5,
+          "url": "packages/0x000000DA-1.0.0.zip",
+          "size": 328342,
+          "sha256": "51a57da32a8a98a900ea125bf49ced4ac02d48a8402a0e54709d45eec298e10d",
           "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "2.2.1-beta",
-          "versionCode": 25,
-          "url": "packages/0x000000DA-2.2.1-beta.zip",
-          "size": 813092,
-          "sha256": "dda028fe4b2805606c24458e212aec02f86ec69dc57d1b29c26d319e690c5748",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "2.2.0-beta",
-          "versionCode": 24,
-          "url": "packages/0x000000DA-2.2.0-beta.zip",
-          "size": 810712,
-          "sha256": "5a292f793f626725d66c2ccd429174172a81a51587723533b808813661f5623e",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "2.1.0-beta",
-          "versionCode": 23,
-          "url": "packages/0x000000DA-2.1.0-beta.zip",
-          "size": 810065,
-          "sha256": "5e852eb770434397d0405788cacbba29953a09b2de981004f9e3cf93eab8a437",
-          "ihu": [
-            "3.0",
-            "3.1",
             "3.2"
           ]
         }
@@ -167,18 +71,29 @@
     {
       "id": "0x000000D0",
       "name": "Doom",
-      "version": "0.1.2",
-      "versionCode": 3,
+      "version": "0.1.3",
+      "versionCode": 4,
       "summary": "Need we say more",
       "author": "id Software / doomgeneric",
-      "url": "packages/0x000000D0-0.1.2.vbf",
-      "size": 2757698,
-      "sha256": "61db7243f4da4ee19889ea68aae4531dee676a9ec3cdcf1bac6bfcb2ee2a6afa",
+      "url": "packages/0x000000D0-0.1.3.zip",
+      "size": 2022263,
+      "sha256": "25709a935463b65e32168994bcee7711b13b1e68c353d51e5d9fa63e5e38064b",
       "ihu": [
         "3.0",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "versionCode": 3,
+          "url": "packages/0x000000D0-0.1.2.vbf",
+          "size": 2757698,
+          "sha256": "61db7243f4da4ee19889ea68aae4531dee676a9ec3cdcf1bac6bfcb2ee2a6afa",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.1",
           "versionCode": 2,
@@ -249,43 +164,6 @@
       ]
     },
     {
-      "id": "0x000000D1",
-      "name": "OpenIHU Diagnostics",
-      "version": "0.1.2-beta",
-      "versionCode": 3,
-      "summary": "Beta. Fault codes, live values and reports. Tries to read the car with nothing plugged in; not yet proven on a car.",
-      "author": "aaayd",
-      "url": "packages/0x000000D1-0.1.2-beta.zip",
-      "size": 535795,
-      "sha256": "4438840ad60e49899ec753e10a55da0390668f54de57bfcfac39fd25e5a418b5",
-      "ihu": [
-        "3.0",
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "0.1.1-beta",
-          "versionCode": 2,
-          "url": "packages/0x000000D1-0.1.1-beta.zip",
-          "size": 535708,
-          "sha256": "64c0ae2d5e8cb439fed9d25f736d941d8c6ddef0da46f41578d76d1a008d0a72",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.0-beta",
-          "versionCode": 1,
-          "url": "packages/0x000000D1-0.1.0-beta.zip",
-          "size": 527957,
-          "sha256": "07c5c2464045eeccc1326207a7d60dad140c668ad5c430031bd3920dc8b973d0",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "0x000000D5",
       "name": "RemoteLogger",
       "version": "0.1.2",
@@ -339,66 +217,6 @@
       ]
     },
     {
-      "id": "0x000000D2",
-      "name": "SensusAuto",
-      "version": "0.1.0-beta",
-      "versionCode": 1,
-      "summary": "Beta, not yet tried in a car. Android Auto on the full screen, by cable or Wi-Fi. An ordinary phone will probably refuse it. Logs go to a USB stick.",
-      "author": "aaayd",
-      "url": "packages/0x000000D2-0.1.0-beta.vbf",
-      "size": 293251,
-      "sha256": "f6eeed3fa2516c53bc0add19fe3322338e08b3e90bc6583a94be9a2929ad357a",
-      "ihu": [
-        "3.2"
-      ]
-    },
-    {
-      "id": "0x000000D4",
-      "name": "SensusMirror",
-      "version": "0.2.2-beta",
-      "versionCode": 6,
-      "summary": "Beta, not yet tried in a car: 0.2.1 made the unit restart. Shows the car's own Android Auto large for a minute, parked, view only. Open it, wait for Ready, then open Android Auto.",
-      "author": "aaayd",
-      "url": "packages/0x000000D4-0.2.2-beta.vbf",
-      "size": 93288,
-      "sha256": "c30d9882554cbf20696494298cff3340390efb83e6dcf274834d19499dc21e30",
-      "ihu": [
-        "3.2"
-      ],
-      "versions": [
-        {
-          "version": "0.2.0-beta",
-          "versionCode": 4,
-          "url": "packages/0x000000D4-0.2.0-beta.vbf",
-          "size": 95027,
-          "sha256": "43ef3f976db039399562fe12387cd51ccbc7b1dd227f9aaaa9b87d9bc546d48c",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.1-beta",
-          "versionCode": 3,
-          "url": "packages/0x000000D4-0.1.1-beta.vbf",
-          "size": 76068,
-          "sha256": "e3105b7564d22411c31910557f65fb0ef7c670addfdbb52fb916c987252c5a77",
-          "ihu": [
-            "3.2"
-          ]
-        },
-        {
-          "version": "0.1.0-beta",
-          "versionCode": 2,
-          "url": "packages/0x000000D4-0.1.0-beta.vbf",
-          "size": 74057,
-          "sha256": "52b23fb44c3e767a422f3d72f03472074f7d340f86d72d03634c0ce8c90e2a48",
-          "ihu": [
-            "3.2"
-          ]
-        }
-      ]
-    },
-    {
       "id": "0x000000D3",
       "name": "Weather",
       "version": "0.1.4",
@@ -413,6 +231,17 @@
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.1.3-beta",
+          "versionCode": 4,
+          "url": "packages/0x000000D3-0.1.3-beta.zip",
+          "size": 2340422,
+          "sha256": "915007d8bc9eac41207dd150ab53629ff0c90cd8113fb3b363ec15b777cdad2a",
+          "ihu": [
+            "3.0",
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.2-beta",
           "versionCode": 3,
