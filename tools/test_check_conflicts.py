@@ -210,8 +210,10 @@ class Conflicts(unittest.TestCase):
         self.fine(old, app(0x51, "New"), also=["main"], warnings=1)
         self.write(old)
         index = os.path.join(self.dir, "spappstore.json")
-        text = open(index).read().replace("1.0.0", "1.0.1")
-        open(index, "w").write(text)
+        with open(index) as f:
+            text = f.read().replace("1.0.0", "1.0.1")
+        with open(index, "w") as f:
+            f.write(text)
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(cc.main([self.dir, "--also", "main"]), 1)
 

@@ -54,6 +54,8 @@ python tools/check-conflicts.py --also store/main --also store/beta
 The icons that the manifest names for the car's menu have to be square, with at least 8 % of the canvas clear on every side (14 of
 84 pixels looks right): the unit scales the whole canvas, so a picture that fills it is too big for its place.
 
+If a coding agent makes the pull request for you: [AGENTS.md](AGENTS.md) tells it to do all this.
+
 The check only sees names and paths that are written out in the package, not those an app puts together while it runs.
 
 Only send apps that you made or may pass on. For an update, raise `ApplicationVersion`
