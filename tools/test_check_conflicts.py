@@ -8,6 +8,7 @@ import struct
 import subprocess
 import tempfile
 import unittest
+import unittest.mock
 import zipfile
 import zlib
 
@@ -65,6 +66,11 @@ class Conflicts(unittest.TestCase):
         self.addCleanup(t.cleanup)
         self.dir = t.name
         self.git("init", "-q", "-b", "work")
+        # on GitHub the checker words its messages for GitHub; the tests read the plain ones
+        env = unittest.mock.patch.dict(os.environ)
+        env.start()
+        self.addCleanup(env.stop)
+        os.environ.pop("GITHUB_ACTIONS", None)
 
     def git(self, *a):
         subprocess.run(["git", "-C", self.dir, "-c", "user.name=t", "-c", "user.email=t@example.invalid", "-c", "commit.gpgsign=false"] + list(a), check=True, stdout=subprocess.DEVNULL)
@@ -224,7 +230,6 @@ class Conflicts(unittest.TestCase):
 
     def test_names_cannot_give_commands_to_github(self):
         os.environ["GITHUB_ACTIONS"] = "true"
-        self.addCleanup(os.environ.pop, "GITHUB_ACTIONS")
         _, out = self.run_it(app(0x50, "One"), app(0x51, "One\n::error::x"), app(0x50, "Two\r::stop-commands::x"))
         self.assertFalse([l for l in out.splitlines() if l.startswith(("::error::x", "::stop"))], out)
 
