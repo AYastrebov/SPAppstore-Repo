@@ -1,0 +1,50 @@
+# Looks at every pull request, so that no two apps get in each other's way on a unit, and the icons fit its menu. It only reads: nothing of a package is run.
+name: Check the apps
+
+on:
+  pull_request:
+  push:
+    branches: [main, beta]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1      # v7.0.1
+        with:
+          path: repo
+          persist-credentials: false
+      # repo-tool.py: the check that the README asks for, and what reads .vbf packages. A fixed commit; raise it for a newer one.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1      # v7.0.1
+        with:
+          repository: aaayd/SPAppstore-SampleRepo
+          ref: 8b5c5b11c520177a601a074fcc22d2415ec9460d
+          path: sample
+          persist-credentials: false
+      - name: The checker finds what it should
+        run: python3 -m unittest discover -s repo/tools
+      - name: The index and the packages are sound
+        run: python3 sample/repo-tool.py check repo
+      - name: No two apps conflict, and the icons fit
+        working-directory: repo
+        env:
+          UPSTREAM: https://github.com/${{ github.repository }}
+          PUSHED: ${{ github.event_name == 'push' && github.ref_name || '' }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          also=()
+          for b in main beta; do
+            from="refs/heads/$b"
+            if [ "$b" = "$PUSHED" ]; then from="$BEFORE"; fi      # after a push: what was there before it, not the push itself
+            if [ "$from" = 0000000000000000000000000000000000000000 ]; then continue; fi
+            if git fetch --quiet --depth=1 "$UPSTREAM" "$from:refs/remotes/upstream/$b"; then
+              also+=(--also "upstream/$b")
+            else
+              echo "::warning::could not get $b: not compared with it"
+            fi
+          done
+          python3 tools/check-conflicts.py "${also[@]}" --repo-tool ../sample/repo-tool.py
