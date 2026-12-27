@@ -5,13 +5,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.6.0-beta",
-      "versionCode": 36,
+      "version": "3.7.0-beta",
+      "versionCode": 37,
       "summary": "TEST, not tried in a car yet: wireless starts by itself with the phone's Bluetooth. It adds a service that runs at every start of the car. If in doubt, stay on 3.1.0.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.6.0-beta.zip",
+      "url": "packages/0x000000DA-3.7.0-beta.zip",
       "size": 878879,
-      "sha256": "7027f19aaddad987b1f351cdd6a20d1a164711156fc73ce12d26da77985c2566",
+      "sha256": "c5944014c8d401059f1c36a2175a03aaf897411d258fae193416a2e21282dea8",
       "ihu": [
         "3.2"
       ],
