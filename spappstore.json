@@ -5,19 +5,31 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.2.0-beta",
-      "versionCode": 32,
-      "summary": "Wireless: the phone starts it by itself over Bluetooth and the car's hotspot, see Settings, Wireless. Polish and other letters on the driver display. Test version.",
+      "version": "3.3.0-beta",
+      "versionCode": 33,
+      "summary": "Wireless without typing: the app gets the hotspot's name and password from the car. New, please send the log if the phone does not start.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.2.0-beta.zip",
-      "size": 834812,
-      "sha256": "8b796af73e69776a4ccd4eea1d39e47e5c8ba1829c697c0c2955490dbda9f921",
+      "url": "packages/0x000000DA-3.3.0-beta.zip",
+      "size": 838331,
+      "sha256": "331b0fbcfc71d605b1c0fb43f6d7b4aa319853f13c41e54959bbf678263bf8b0",
       "ihu": [
         "3.0",
         "3.1",
         "3.2"
       ],
       "versions": [
+        {
+          "version": "3.2.0-beta",
+          "versionCode": 32,
+          "url": "packages/0x000000DA-3.2.0-beta.zip",
+          "size": 834812,
+          "sha256": "8b796af73e69776a4ccd4eea1d39e47e5c8ba1829c697c0c2955490dbda9f921",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "3.1.0",
           "versionCode": 31,
@@ -144,18 +156,6 @@
           "url": "packages/0x000000DA-1.13.0-beta.zip",
           "size": 809602,
           "sha256": "b6e87c48724f5fcfd2b135d4ca7bc1a416ae1ad68b33356c061b952176e844e9",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "1.12.0",
-          "versionCode": 20,
-          "url": "packages/0x000000DA-1.12.0.zip",
-          "size": 460005,
-          "sha256": "074274af349e73748902987a398ffb6b9371f4ad65d7fcb701df6513726bda8b",
           "ihu": [
             "3.0",
             "3.1",
