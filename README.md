@@ -33,6 +33,22 @@ This repository is on by default in Homebrew, so an app in it is listed for ever
 3. Add your app to the table above, with a link to its source and its licence.
 4. Open the pull request. Say what the app does, and which IHU versions you have tried it on in a car.
 
+Every pull request is checked by itself: that the index and the packages are sound, and that no two apps, here or on the other
+branch, get in each other's way. So give your app its own `PackageID`, name, program names, folders, port on `127.0.0.1`, names of
+shared memory and mutexes, and GUID of its firewall sublayer: new ones, not those of the app you started from. To look before you send it:
+
+```sh
+git fetch https://github.com/aaayd/SPAppstore-Repo main:refs/remotes/store/main beta:refs/remotes/store/beta
+python tools/check-conflicts.py --also store/main --also store/beta
+```
+
+The icons that the manifest names for the car's menu have to be square, with at least 8 % of the canvas clear on every side (14 of
+84 pixels looks right): the unit scales the whole canvas, so a picture that fills it is too big for its place.
+
+If a coding agent makes the pull request for you: [AGENTS.md](AGENTS.md) tells it to do all this.
+
+The check only sees names and paths that are written out in the package, not those an app puts together while it runs.
+
 Only send apps that you made or may pass on. For an update, raise `ApplicationVersion`
 ([how](https://github.com/aaayd/SPAppstore-SampleRepo/blob/main/docs/updating-an-app.md)) and make another pull request.
 
