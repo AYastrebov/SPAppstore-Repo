@@ -8,15 +8,15 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 ![Settings for the driver display](images/driver-display.png)
 
 > [!WARNING]
-> **This is the beta.** 3.8.0 has not been tried in a car yet. Try it parked first. **Versions** takes you back to an older one.
+> **This is the beta.** What is new in 3.8.3 has not been proven in a car yet. Try it parked first, and restart the unit once after installing. **Versions** takes you back to an older one.
 
 ## What it does
 
 - **Full screen**, or in the half screen with the next turn and the song
-- **A live map on the driver display**, with the next turn on it
+- **A live map on the driver display**, with the next turn on it and a zoom of its own
 - **Your song and its cover** below that map
 - **The voice button** on the steering wheel: hold it for about a second
-- **Head-up display**: the next turn on the windscreen, in a car that has one. New, and off until you switch it on
+- **Head-up display**: the next turn on the windscreen, in a car that has one. Not tried in a car yet, and off until you switch it on
 
 > [!IMPORTANT]
 > Turn off auto-launch of the car's own Android Auto first. On an IHU 3.1 or 3.2 the unit closes this app when the car's own one comes up.
@@ -45,6 +45,8 @@ Set its application to **Map** in the car. It needs the 12.3-inch display.
 |---|---|
 | 3.1, 3.2 | On from the start |
 | 3.0 | Off, as the unit is slower: switch it on in *Settings* |
+
+**Map zoom** is under *Settings*, *Driver display*: lower shows more road, with smaller letters. The app offers to connect the phone again, as the zoom changes only then.
 
 The **head-up display** has a switch under *Settings*, *Driver display*. It loads a small library into the car's own display program, and only if that is exactly one of the two versions it knows, of an IHU 3.2 and of an IHU 3.0. With any other it does nothing.
 

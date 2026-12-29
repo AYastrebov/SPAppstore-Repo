@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.8.3
+
+Map zoom has not been tried in a car yet. The microphone fix ran in one for half an hour, but no call was made with it that we know of.
+
+- **Map zoom** for the live map on the driver display: lower shows more road, higher is nearer. It changes when the phone connects again
+- **Phone calls**: the app no longer claims the microphone, which could leave a call without sound on both sides
+- **The Assistant** hears you again if the microphone stops while you speak
+- The car's noise canceler is left alone
+
+Restart the unit once after installing.
+
 ## 3.8.0
 
 Not tried in a car yet.
