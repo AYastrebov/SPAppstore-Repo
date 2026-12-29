@@ -1,0 +1,112 @@
+# Changelog
+
+## 3.8.0
+
+Not tried in a car yet.
+
+- **Head-up display**: the next turn on the windscreen and in the driver display's own guidance, in a car that has one. Off until you switch it on in *Settings*, *Driver display*
+
+## 3.7.1
+
+- **Music** on the driver display comes and goes at once, without connecting the phone again
+- *Transparency* is shown only where it does something: with *Turn by turn* on *Ours*
+
+## 3.7.0
+
+- The driver display has **a settings page of its own**
+- **Position**: from the phone, or from the car (*Advanced*)
+
+## 3.6.3
+
+- The log tells how long each step of a picture takes, to find delays
+
+## 3.6.2
+
+- **A smoother picture with less delay**: it is on the screen within 5 ms of its arrival, not 20
+- Only the rows that have changed are drawn, and a picture is passed over if a newer one is there
+
+## 3.6.1
+
+- Safety fixes from an audit of the code: what a phone sends can no longer write past the end of a name, or claim too much memory
+- A live map that cannot be drawn no longer stays on the driver display
+- Smaller fixes in the sound, the display and the log
+
+## 3.6.0
+
+- **The song with its cover** below the live map
+- Street names and songs in Japanese, Arabic, Hebrew, Thai, Korean, Chinese and other writing on the driver display
+
+## 3.5.0
+
+- Turn by turn and roundabouts are the navigation app's own as it comes
+- The live map is standard
+
+## 3.4.10
+
+- A trial, taken back in 3.5.0: the car is named to the phone as its own Android Auto names it
+
+## 3.4.9
+
+- The phone's bars follow day and night by themselves
+
+## 3.4.8
+
+- Dusk or a change of *Theme* no longer ends the connection with some phones
+
+## 3.4.7
+
+- The same fix on a unit that had 3.4.5
+
+## 3.4.6
+
+- Another theme is asked of the phone only once its picture has run for a while
+
+## 3.4.5
+
+- The phone's own bars and menus are light by day and dark by night
+
+## 3.4.4
+
+- Two fingers on the map work as they should
+- The car counts as standing until it says that it drives
+- A size of your own for the live map
+- *Turn by turn*: *Ours* or *App's*
+- Roundabouts without a made-up arrow
+- The voice volume starts at 175%
+
+## 3.3.0
+
+- A roundabout's arrow points to its exit
+- A steadier and faster live map, and one that no longer flickers on an IHU 3.0
+- An *Advanced* page
+- Safety fixes
+
+## 3.1.0
+
+- Wi-Fi finds a phone behind the car's connectivity module
+- A faster map on an IHU 3.0
+
+## 3.0.0
+
+- **A fast live map** with a small turn card
+- Simpler settings
+- Works as a media app of the car
+
+## 2.0.0
+
+- **IHU 3.0**: the picture and the live map
+
+## 1.12.0
+
+- Android Auto itself in the small view, with the next turn and the song
+- **A map on the driver display**, with lanes
+- The size in dpi, dark pages and a new icon
+
+## 1.2.0
+
+- The song and the next turn on the driver display
+- **The voice button** on the steering wheel
+
+## 1.0.0
+
+- The first version: Android Auto on the full screen of an IHU 3.2, by cable or Wi-Fi

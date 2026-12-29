@@ -162,7 +162,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000DA/README.md",
+      "changes": "pages/0x000000DA/CHANGELOG.md"
     },
     {
       "id": "0x000000D0",
@@ -202,7 +204,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000D0/README.md",
+      "changes": "pages/0x000000D0/CHANGELOG.md"
     },
     {
       "id": "0x000000D6",
@@ -230,7 +234,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000D6/README.md",
+      "changes": "pages/0x000000D6/CHANGELOG.md"
     },
     {
       "id": "0x000000D9",
@@ -260,7 +266,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000D9/README.md",
+      "changes": "pages/0x000000D9/CHANGELOG.md"
     },
     {
       "id": "0x000000B9",
@@ -274,7 +282,9 @@
       "sha256": "87fc1a0f8285859b05e30d2f6d35a2ebcf93c240dcfa946939c8f2cf4dfc0f3e",
       "ihu": [
         "3.2"
-      ]
+      ],
+      "page": "pages/0x000000B9/README.md",
+      "changes": "pages/0x000000B9/CHANGELOG.md"
     },
     {
       "id": "0x000000D5",
@@ -316,7 +326,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000D5/README.md",
+      "changes": "pages/0x000000D5/CHANGELOG.md"
     },
     {
       "id": "0x00000081",
@@ -330,7 +342,9 @@
       "sha256": "f1c6cf2129858cd02993795a30c07eac9e791a7799e7d0f9874728b32d429fd4",
       "ihu": [
         "3.0"
-      ]
+      ],
+      "page": "pages/0x00000081/README.md",
+      "changes": "pages/0x00000081/CHANGELOG.md"
     },
     {
       "id": "0x000000D3",
@@ -382,7 +396,9 @@
             "3.2"
           ]
         }
-      ]
+      ],
+      "page": "pages/0x000000D3/README.md",
+      "changes": "pages/0x000000D3/CHANGELOG.md"
     }
   ]
 }
