@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.8.12
+
+Not tried in a car yet.
+
+- **The phone connects sooner** by cable (IHU 3.1 and 3.2): the app looks for it while the page is still loading, and no longer gives the car four seconds first
+- **A phone that the car's own Android Auto has** is taken over without a wait of ten seconds
+- **The wrong USB socket** is named after about four seconds, not nine
+- **Full screen** is asked for during two minutes after the car's start, as some cars need that long
+- **The live map** no longer blinks black between day and night, and a bridge or short tunnel does not switch it (by Salru13)
+- **Spoken directions** are heard without music before them, also after a call (by Salru13)
+- **IHU 3.0**: less delay on the center screen and a smoother map on the driver display (by Salru13)
+
+If the phone now connects worse than before, please send the log.
+
 ## 3.8.3
 
 Map zoom has not been tried in a car yet. The microphone fix ran in one for half an hour, but no call was made with it that we know of.

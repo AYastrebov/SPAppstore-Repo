@@ -8,7 +8,7 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 ![Settings for the driver display](images/driver-display.png)
 
 > [!WARNING]
-> **This is the beta.** What is new in 3.8.3 has not been proven in a car yet. Try it parked first, and restart the unit once after installing. **Versions** takes you back to an older one.
+> **This is the beta.** What is new in 3.8.12 has not been tried in a car yet. Try it parked first. **Versions** takes you back to an older one.
 
 ## What it does
 
@@ -29,7 +29,7 @@ Android Auto on the **full screen** of your Sensus, by cable or Wi-Fi, with touc
 2. Unlock it, and open Android Auto+
 3. Accept what the phone asks the first time
 
-Nothing happens? Try the car's other USB socket.
+Nothing happens? Try the car's other USB socket. The app names it too, if the unit does not react to your phone.
 
 ### By Wi-Fi
 
