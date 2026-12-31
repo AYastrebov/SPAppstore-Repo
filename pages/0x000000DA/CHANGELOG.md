@@ -1,5 +1,40 @@
 # Changelog
 
+## 3.8.19
+
+Not tried in a car in this form, on any IHU version. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2. Where a part of it was in a car, the line says so.
+
+**Calls and sound**
+
+- **Telephone calls** are meant to go through the car (IHU 3.1 and 3.2): the app asks the car for its Bluetooth address and tells it to the phone. The phone has to be connected to the car's Bluetooth
+- **Car audio or Phone**: with *Settings, Advanced, Car audio: Stays on*, a phone that connects does not silence the radio, and a button chooses whose sound plays (IHU 3.1 and 3.2; off as it comes)
+- **The voice button** is heard at the first hold
+- **Voice channel: Car's own** goes back to the music if the car plays nothing there (by samazak)
+- **Mic channel: Car's own**, a trial with the car's own noise canceler (IHU 3.1 and 3.2; off as it comes)
+
+**Connecting**
+
+- **Wireless adapters** left in the socket are looked for again (IHU 3.1 and 3.2; by Deneden, an earlier build of it ran in a car with a 3.2) and asked again while their phone is away (by duoyi88)
+- **A box that refused with status -3** connects (by timofey97, an earlier build of it ran in a car with a 3.2)
+
+**Displays**
+
+- **Head-up display**: the helper starts at once (by elliotnash, tried in a car with a 3.2; not on a 3.0). Still off until you switch it on. Try it parked first
+- **A map that turns black** with a change of the view is drawn anew by itself (by samazak)
+- **The live map** follows day and night together with the center screen (by rtaylorgraham)
+- **Made small while the car drives**, the app stays small (by samazak)
+- **Closed to its tile**, the app says what plays (by duoyi88)
+- **IHU 3.0**: 1080p on the center screen, and *Map motion: Smooth* for the live map (by Salru13, an earlier build of it ran in one car with a 3.0)
+- **exact = 1** in `settings.txt`: with 1080p, the picture point for point (IHU 3.1 and 3.2; by lewaluigi, an earlier build of it ran in a car with a 3.2)
+
+**Languages**
+
+- **Lithuanian and Polish** (by samazak) and **Traditional Chinese** (by duoyi88). The newest few texts were added without a native speaker: corrections are welcome
+
+Android Auto without a cable, by the car's own hotspot, is not in this version. If you have a wireless test from the DevRepo (3.8.5 to 3.8.18), remove it and restart the unit first.
+
+If something is worse than before, please send the log.
+
 ## 3.8.12
 
 Not tried in a car yet.
