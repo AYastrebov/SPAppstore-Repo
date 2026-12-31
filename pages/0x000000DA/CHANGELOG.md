@@ -1,5 +1,27 @@
 # Changelog
 
+## 3.8.22
+
+Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2.
+
+**The car's sound as with the car's own Android Auto** (IHU 3.1 and 3.2)
+
+- *Settings, Advanced, Car audio* has a third choice, **Car's own**, and the update sets it once, together with *Voice channel: Car's own* (which begins with the app's next start). **This changes how the app behaves**: *Car audio: Stops* is how it was before
+- The radio plays on when the app is opened or a phone is plugged in. When the phone plays, the car changes to the app
+- Choose the radio in the car, and the phone's music stops. Choose the app again, and the phone goes on playing by itself
+- Directions and the assistant are heard over the radio, with the car's own volume for them. If the car's channel for them is not there, the car changes to the app instead
+- The app cannot be the car's source "Android Auto" itself: the car's own program holds that. It behaves as that program does, as read in it
+
+**A warning about calls**
+
+- When a phone has been on the cable for twenty seconds and is not in the car's Bluetooth, a strip above its picture says that calls will not go through the car. In full screen and in the small view. Not on an IHU 3.0 yet, whose picture is drawn another way
+- *OK* sends it away until the next time a phone is plugged in, *Don't show again* for good. *Settings, Advanced, Call warning* brings it back
+- Pair the phone with the car once, in the car's Bluetooth menu, and it goes by itself
+
+**A button for the settings** on the full picture, at the top right. A line `plain_full = 1` in `settings.txt` takes it away.
+
+If the app has no sound, or the radio stops by itself, or the warning is wrong, please send the log.
+
 ## 3.8.20
 
 Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2.
