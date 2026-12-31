@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.8.26
+
+Fixes from the log of a drive with 3.8.25, in a car with an IHU 3.2. This build itself has not been in a car yet. All of it is about *Car audio: Car's own* (IHU 3.1 and 3.2).
+
+In that drive the change between the radio and the phone worked each time, within about a second.
+
+- **The button on the small view shows whose sound plays now**: the radio's sign while the radio plays, the phone's while the phone plays. Before, it showed what a tap would bring, which read the wrong way round
+- **The radio stays once you have chosen it.** A phone asked for its music again by itself a few seconds later, and got it. Now it gets the sound back when somebody asks for it: the button, a tap on the picture, a key, the voice button, or play on the phone
+- **The assistant and the navigation's alerts are heard while the radio plays.** The phone sends them without asking for the sound first, so there was nowhere to play them. The car now changes to the app for them, and back to the radio when they are said
+- The change to the phone begins half a second sooner
+
 ## 3.8.25
 
 The fix for the car's sound follows from what was seen in a car with an IHU 3.2, but has not been in a car itself. The part for an IHU 3.0 was driven in one car with a 3.0, by its author.
