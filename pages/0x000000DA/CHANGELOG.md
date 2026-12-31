@@ -1,5 +1,20 @@
 # Changelog
 
+## 3.8.25
+
+The fix for the car's sound follows from what was seen in a car with an IHU 3.2, but has not been in a car itself. The part for an IHU 3.0 was driven in one car with a 3.0, by its author.
+
+**Car audio: Car's own** (IHU 3.1 and 3.2)
+
+- **The phone's music, the assistant and the navigation's alerts come at once**, also while the radio plays. Before, the car changed to the app and the app did not notice: the radio fell silent, nothing was heard, and it took a second tap. The car does not always say that the sound is the app's now, so the app asks until it is
+- **After an alert or the assistant, the radio goes on** by itself, if it played before
+- If this is still not right in your car, *Car audio: Stops* is how it was before 3.8.21, and please send the log
+
+**IHU 3.0** (by Salru13, driven in a car with an IHU 3.0)
+
+- **An evener live map** with *Map motion: Smooth*: fewer small jerks
+- **The song alone** on the driver display (*Map: Off*, *Music: On*) shows how far the song is, and can stand on its own cover (*Background*)
+
 ## 3.8.24
 
 A fix after a drive with 3.8.2x in a car with an IHU 3.2. This build itself has not been in a car yet.
