@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.8.23
+
+Not tried in a car yet, and not with a phone: it follows from reading the phone's Android Auto (18.2).
+
+- **The arrow on Android Auto's bar**, which leads out of Android Auto to the app's pages and settings, is meant to be back. The phone shows it only to a head unit that speaks version 4.3 or newer of the protocol. The app did so up to 3.4, with its own turn card on the driver display; from 3.5.0 on it said 1.6, and the arrow was gone. Now it says 4.3 to every phone
+- With 4.3 the phone's bars also follow the app's *Theme*, as they were meant to
+- A phone that refuses 4.3 is asked with 1.6 at the next try, by itself. A line `protocol_plain = 1` in `settings.txt` goes back to how it was
+- **The round button on the full picture** of 3.8.22 is gone again
+
+If the phone connects worse than before, or the arrow is still not there, please send the log.
+
 ## 3.8.22
 
 Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2.
@@ -18,7 +29,7 @@ Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 
 - *OK* sends it away until the next time a phone is plugged in, *Don't show again* for good. *Settings, Advanced, Call warning* brings it back
 - Pair the phone with the car once, in the car's Bluetooth menu, and it goes by itself
 
-**A button for the settings** on the full picture, at the top right. A line `plain_full = 1` in `settings.txt` takes it away.
+A button for the settings on the full picture was in this version only: 3.8.23 took it out again.
 
 If the app has no sound, or the radio stops by itself, or the warning is wrong, please send the log.
 
