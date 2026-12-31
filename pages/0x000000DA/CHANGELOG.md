@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.8.29
+
+Not tried in a car yet: the pages were looked at on a PC.
+
+**A new first page**
+
+- The app's logo in a ring of seven parts, one for each step of the connection. They fill in purple as the phone connects, the one under way pulses, and a step that failed is red
+- When all are done the ring turns green and Android Auto's picture comes
+- Below it one line that says what is going on. *How to connect* opens the instructions for who wants them
+- **Sound: Car audio or AA**, right on the page, when *Car audio* in the settings is *Stays on* or *Car's own* and the car has said what it plays
+- Back from Android Auto's picture: a tap on the green ring, or the button below it
+- **The small view** has the ring and the switch for the sound as well
+- The pages are in the logo's purple now, not blue
+
 ## 3.8.26
 
 Fixes from the log of a drive with 3.8.25, in a car with an IHU 3.2. This build itself has not been in a car yet. All of it is about *Car audio: Car's own* (IHU 3.1 and 3.2).
