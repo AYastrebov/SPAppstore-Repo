@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.8.24
+
+A fix after a drive with 3.8.2x in a car with an IHU 3.2. This build itself has not been in a car yet.
+
+- **The assistant and the navigation's alerts are heard again.** 3.8.21 to 3.8.23 set *Voice channel* to *Car's own* with the update. In the car they were then silent: the car took the sound for its own voice channel and played nothing that could be heard. The update sets *Voice channel* back to *With music*, once. Who wants the car's own channel can still choose it under *Settings, Advanced*
+- While the radio plays (*Car audio: Car's own*), a direction or the assistant now changes the car to the app, so that it is heard
+- In that car, telephone calls went through the car
+
 ## 3.8.23
 
 Not tried in a car yet, and not with a phone: it follows from reading the phone's Android Auto (18.2).
@@ -17,10 +25,10 @@ Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 
 
 **The car's sound as with the car's own Android Auto** (IHU 3.1 and 3.2)
 
-- *Settings, Advanced, Car audio* has a third choice, **Car's own**, and the update sets it once, together with *Voice channel: Car's own* (which begins with the app's next start). **This changes how the app behaves**: *Car audio: Stops* is how it was before
+- *Settings, Advanced, Car audio* has a third choice, **Car's own**, and the update sets it once. **This changes how the app behaves**: *Car audio: Stops* is how it was before
 - The radio plays on when the app is opened or a phone is plugged in. When the phone plays, the car changes to the app
 - Choose the radio in the car, and the phone's music stops. Choose the app again, and the phone goes on playing by itself
-- Directions and the assistant are heard over the radio, with the car's own volume for them. If the car's channel for them is not there, the car changes to the app instead
+- Directions and the assistant were sent to the car's own voice channel by this version: that was silent in a car, and 3.8.24 took it back
 - The app cannot be the car's source "Android Auto" itself: the car's own program holds that. It behaves as that program does, as read in it
 
 **A warning about calls**
