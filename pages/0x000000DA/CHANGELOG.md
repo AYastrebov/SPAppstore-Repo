@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.8.20
+
+Not tried in a car yet. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2.
+
+- **Telephone calls on an IHU 3.0** are meant to go through the car as well: the app asks the car for its Bluetooth address and tells it to the phone, as 3.8.19 does on an IHU 3.1 and 3.2. The car's own Android Auto does it the same way on all three, as its programs show
+- Nothing changes on an IHU 3.1 or 3.2
+
+**How calls work**, in the car's own Android Auto and here: the sound of a call never goes over the cable. The car tells the phone its Bluetooth address over the cable, and the phone then uses the car's hands-free for calls. So the phone has to be paired with the car, once, in the car's Bluetooth menu, and Bluetooth has to be on. The car's own Android Auto can also pair a new phone by itself; this app cannot, as the car gives the pairing code only to its own one.
+
+A line `bluetooth_address = off` in `settings.txt` switches this off. If calls are worse than before, please send the log.
+
 ## 3.8.19
 
 Not tried in a car in this form, on any IHU version. It ran only on a PC, in an emulator of an IHU 3.0 and a 3.2. Where a part of it was in a car, the line says so.
