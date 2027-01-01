@@ -1,8 +1,14 @@
 # Changelog
 
+## 3.8.30
+
+A fix from the log of 3.8.29 in a car with an IHU 3.2. This build itself has not been in a car yet.
+
+- **A phone that connects has its picture at once.** If the app's pages had been opened before (with the arrow on Android Auto's bar, or the gear), they stayed there when the phone was plugged in again: the ring turned green and Android Auto came only after a tap. Now Android Auto's picture comes by itself each time a phone connects
+
 ## 3.8.29
 
-Not tried in a car yet: the pages were looked at on a PC.
+The new page was in a car with an IHU 3.2 in this version.
 
 **A new first page**
 
