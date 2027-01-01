@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.8.31
+
+Not tried in a car yet.
+
+**Turn by turn on the driver display's live map** (*Settings, Driver display*)
+
+- Three choices now: **Off**, **App** and **Ours**. *App* is how it comes: the navigation app draws its own card into the map. *Ours* is this app's card over the map's upper edge. *Off* is new: no card at all, the map alone
+- **With *App*, the navigation app's card is meant to be back.** Since 3.8.23 the phone was told that the car shows the turns itself, whatever was chosen, and a phone that is told so leaves its card out. This is read from the phone's Android Auto, not seen in a car: if the card was there for you all along, nothing changes
+- The change shows with the next connection of the phone
+
+The pictures of the first page's ring are 40 kB smaller.
+
 ## 3.8.30
 
 A fix from the log of 3.8.29 in a car with an IHU 3.2. This build itself has not been in a car yet.

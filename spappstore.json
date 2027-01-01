@@ -5,13 +5,13 @@
     {
       "id": "0x000000DA",
       "name": "Android Auto+",
-      "version": "3.8.30",
-      "versionCode": 110,
+      "version": "3.8.31",
+      "versionCode": 111,
       "summary": "Android Auto on the full screen, with a fast live map on the driver display (set its application to Map). First turn off auto-launch of the car's own Android Auto.",
       "author": "aaayd",
-      "url": "packages/0x000000DA-3.8.30.zip",
-      "size": 1997383,
-      "sha256": "c185b72c8dcbbb67e9a8b74201760491d14173471041d78132c863ae6c2c2499",
+      "url": "packages/0x000000DA-3.8.31.zip",
+      "size": 1960226,
+      "sha256": "297fe59113c9ee504c8f57b54edc4c310f073c40a551d5b5f830688ea196a6af",
       "ihu": [
         "3.0",
         "3.1",
@@ -20,6 +20,18 @@
       "page": "pages/0x000000DA/README.md",
       "changes": "pages/0x000000DA/CHANGELOG.md",
       "versions": [
+        {
+          "version": "3.8.30",
+          "versionCode": 110,
+          "url": "packages/0x000000DA-3.8.30.zip",
+          "size": 1997383,
+          "sha256": "c185b72c8dcbbb67e9a8b74201760491d14173471041d78132c863ae6c2c2499",
+          "ihu": [
+            "3.0",
+            "3.1",
+            "3.2"
+          ]
+        },
         {
           "version": "3.8.29",
           "versionCode": 109,
@@ -146,18 +158,6 @@
           "url": "packages/0x000000DA-3.8.0.zip",
           "size": 1881421,
           "sha256": "a1f83f77f85376cd960e3afedd3504bbd29809542c46b4f0a1491d23fb97609f",
-          "ihu": [
-            "3.0",
-            "3.1",
-            "3.2"
-          ]
-        },
-        {
-          "version": "3.7.1",
-          "versionCode": 78,
-          "url": "packages/0x000000DA-3.7.1.zip",
-          "size": 1870058,
-          "sha256": "df80d90cf816ddcfe883b89e3ad2c4499e5901b1dce00753fcf622952e54378f",
           "ihu": [
             "3.0",
             "3.1",
